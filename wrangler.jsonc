@@ -1,0 +1,10 @@
+{
+  "name": "214hz",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./public"
+  },
+  "build": {
+    "command": "mkdir -p public && cp index.html dot.ttf press.ttf OFL.txt OFL-press.txt breakbeats.js public/"
+  }
+}
